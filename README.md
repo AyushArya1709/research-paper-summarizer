@@ -6,6 +6,14 @@ Built using **Python**, **Streamlit**, **LangChain**, and **Groq LLMs**.
 
 ---
 
+## 🥃 App Screenshots
+
+<img width="1135" height="544" alt="image" src="https://github.com/user-attachments/assets/12a8e2aa-dd7f-4d34-9c91-48e437af817e" />
+
+<img width="988" height="875" alt="image" src="https://github.com/user-attachments/assets/b60bf7cf-c62a-4638-9915-3696ca2fe2da" />
+
+<img width="973" height="650" alt="image" src="https://github.com/user-attachments/assets/f1c7c942-25f0-44bb-b24f-48af62629034" />
+
 ## 🚀 Features
 
 * 📄 Upload research papers in PDF format

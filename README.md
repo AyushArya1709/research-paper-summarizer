@@ -158,17 +158,6 @@ For very large documents, this approach may:
 
 ---
 
-## 📸 Demo
-
-Add screenshots of the application here.
-
-Example:
-
-* Upload PDF interface
-* Generated answer screen
-
----
-
 ## 👨‍💻 Author
 
 **Ayush Arya**
